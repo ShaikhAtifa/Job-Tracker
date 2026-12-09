@@ -1,3 +1,7 @@
 node_modules/
 dist/
+client/node_modules/
+client/dist/
 *.db
+*.db-sqlite
+.env
